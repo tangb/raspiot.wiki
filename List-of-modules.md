@@ -1,4 +1,4 @@
-* Actions
+* A
   * [Actions](Actions): custom script execution
 * B
   * [Bulksms](Bulksms): sms provider
