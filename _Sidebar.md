@@ -1,1 +1,1 @@
-* Modules
+* [List of modules](Modules)
