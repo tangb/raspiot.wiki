@@ -1,5 +1,5 @@
 * Actions
-  * (Actions)[Actions]: custom script execution
+  * [Actions](Actions): custom script execution
 * B
   * [Bulksms](Bulksms): sms provider
 * C
