@@ -6,6 +6,7 @@
   * [Cleepbus](Cleepbus): Cleep communication bus
 * D
   * [Database](Database): data saving with charts generation
+  * [Developer](Developer): raspiot developments helper
 * F
   * [Freemobile](Freemobile): french sms provider
 * G
