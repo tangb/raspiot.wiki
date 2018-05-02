@@ -1,4 +1,4 @@
-Cleepbus is a dedicated bus for devices communications. This bus does not send data outside from user network.
+Cleepbus is a dedicated bus for devices communications. This bus does not send data outside of user network.
 
 It is also used by CleepDesktop to discover devices.
 
