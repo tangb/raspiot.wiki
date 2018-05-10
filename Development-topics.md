@@ -1,2 +1,2 @@
 * Create a new module
-  * [Module description](Module-description)
+  * [Module description](Module-content-description)
