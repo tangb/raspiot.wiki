@@ -1,2 +1,2 @@
-* Module creation
-  * toto [Module-description](Module description)
+* Create a new module
+  * [Module description](Module-description)
