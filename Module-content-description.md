@@ -35,9 +35,9 @@ Sample of system module:
 ```
 
 # Path #
-Path are automatically handled by application. So in your `desc.json` refer to a path relative to your module root.
+Paths are automatically handled and fixed by application. So in your `desc.json` you must refer to a path relative to your module root.
 
-To explain it from real example, please refer to sample file above. It refers to this following module tree:
+To explain it with real example, please take a look on sample file above. It refers to this following module tree:
 ```
 <system module root>
  ├─ widgets
