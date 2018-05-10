@@ -51,3 +51,13 @@ To explain it with real example, please take a look on sample file above. It ref
  ├─ system.directive.js
  ├─ system.service.js
 ```
+
+# What is it used for ? #
+During front application startup, raspiot configuration is loaded. With this configuration, installed modules are deducted and `desc.json` files are automatically downloaded.
+
+Once the description file downloaded, mandatory modules stuff is injected in angular application using ocLazyLoad library (services and widget directives) and templates are cached (using angular templateCache). The use of templateCache does all the magic about short module templates paths.
+
+Finally, the application can be displayed. This way of doing decreases startup time loading only useful files and it allows to install/uninstall modules easily.
+
+Last thing to say is module configuration files are only loaded when user opens module config page in settings area.
+
