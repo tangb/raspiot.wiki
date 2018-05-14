@@ -1,4 +1,6 @@
-To load properly module images, you need to use Raspiot angular directive called `moduleImage` that injects automatically your module full path to your relative image path.
+To be completely externalized from raspiot front application, modules are loaded on the fly and complete paths are not known from developper.
+
+So to display properly your module images, you need to use Raspiot angular directive called `moduleImage` which injects automatically your module full path to your relative image path.
 
 ## Example ##
 You have module directory structure like this
