@@ -19,11 +19,10 @@
 * O
   * [Openweathermap](Openweathermap): weather informations
 * P
+  * [Parameters](Parameters): generic raspberry pi parameters (device name, localisation...)
   * [Pushover](Pushover): push message provider
 * S
   * [Sensors](Sensors): sensors (temperature, humidity, motion...) configuration
   * [Smtp](smtp): email provider
   * [Sounds](Sounds): sounds playing
-  * [System](System): raspberry pi configuration
-* U
-  * [Update](Update): system update
+  * [System](System): raspberry pi system configuration (update, troubleshoot)
