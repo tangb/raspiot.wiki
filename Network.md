@@ -1,4 +1,4 @@
-This module helps you configure device network
+This module helps you to configure device network.
 
 The configuration page shows all networks available on all device network interfaces.
 You will find the ethernet interface and all wifi interfaces.
