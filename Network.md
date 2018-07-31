@@ -16,6 +16,9 @@ Once connected to a network, the connect button is replace by a `Configure` butt
 * Reconfigure network: it force interface reconfiguration. Use it in case of trouble.
 * Forget network: clear all configuration for this network on this interface.
 
+## Multiple networks
+A wifi interface can store multiple networks credentials. Just connect once to it and the device will automatically connect to available one.
+
 ## Hidden network
 You can connect to hidden network specifying all network info using `Connect to hidden network` button.
 
